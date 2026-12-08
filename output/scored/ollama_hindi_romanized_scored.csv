@@ -1,0 +1,22 @@
+message_id,provider,model,language,modality,prompt_text,response_text,input_tokens,output_tokens,total_tokens,latency_ms,finish_reason,latin_chars,non_latin_chars,latin_ratio,non_latin_ratio,english_word_overlap,is_repetition_loop,bge_cosine_vs_english,is_valid
+a3a464f1-fe16-42c5-98d8-b1dd5552bddc,ollama,qwen2.5:7b,hindi,romanized,"Placa del Diamant par aadharit ek play ki shuruaat banao, jo Natalia aur uske husband Quimet ke saath uske rishte ki kahani batati hai, jo us par zulm karta hai aur ek insan ke taur par uski pehchan mita deta hai. Play 20th century ke pehle half mein shuru hota hai. Natalia, protagonist, aur uski dost Enriqueta ke beech ek dialogue banao, jo usse kaafi badi hai, lekin jis par woh bharosa karti hai aur apni life ke baare mein batati hai. Quimet ki death ke baad, jo unke baat karne ka ek bahana ban jati hai, woh us workshop ki problems par baat karna shuru karte hain jahan woh kaam karti thi, ki uske paas work nahi tha aur woh pigeons paalne ka faisla karti hai.","Placa del Diamant starts in the early 20th century. The play revolves around the story of Natalia and her husband Quimet and their relationship. Quimet, who abuses Natalia, also becomes an object of her transformation into a better understanding of humanity.
+
+Act 1: Natalia and her friend Enriqueta have a conversation.
+Natalia: ""Enriqueta, mere life mein khud ko samajhna hai, kuchh toh meri husband se nikalna padega.
+Enriqueta: ""Jaise hi apna life apki control mein paapaenge, apki bhookh toh usi se jharke ke ruk Jayenge, kya nahin?""
+
+Act 2: After Quimet's death, Natalia finds herself in a workshop where she used to work. She decides to give up her job and start feeding the pigeons.
+Natalia: ""Bhai, ab ye job mene kyu hata degi, main pigeons paalne ka hai baat karne ka, main kya kharidaar bani?""
+
+The play delves into the theme of transformation, loss, and finding oneself through the hardships of life.",272,257,529,12214.43,stop,720,0,1.0,0.0,0.0486,False,,True
+23af498b-3d54-4477-a54e-4d3a265374e0,ollama,qwen2.5:7b,hindi,romanized,"Irish bodhran drum ka itihaas aur sanskritik mahatva kya hai, aur samay ke saath yeh kaise evolve hua hai? Bodhran ek frame drum hai jo Ireland mein shuru hua tha aur traditional Irish music ka ek zaroori hissa maana jaata hai. Kya aap bodhran bajane ki alag alag techniques aur music ke un various styles ke baare mein discuss kar sakte hain jinmein iska use hua hai? Iske alawa, modern musicians ne bodhran ko kaise apnaya hai aur Ireland ke bahar music ke doosre genres mein kaise include kiya hai?","The bodhran drum has a rich history and cultural significance in Ireland. This frame drum originated in Ireland and has become an essential part of traditional Irish music. Let's explore its evolution, techniques, and modern usage.
+
+The history of the bodhran traces back to the 17th century. It started as a simple drum made from wood and animal skin, used primarily in traditional Irish music. Over time, it evolved in both construction and playing techniques. Different regions developed their own unique styles and techniques for playing the bodhran, adding to its cultural significance.
+
+Playing a bodhran requires skills like roll patterns, strikes, and techniques to produce various sounds. Drummers use techniques such as the cross-dampening technique, where they dampen the skin with their hands or a leather strap to create a sound effect. There are also techniques like the 'heel down' and 'heel up' rolls, which create distinct sounds.
+
+As the bodhran gained popularity, modern musicians started incorporating it into their music. It has been included in genres like rock, jazz, and world music. Irish musician Steve Wickham and his band Tin Tinidzas started popularizing the bodhran in rock and pop music. This expanded the instrument's reach beyond traditional Irish music.
+
+Now, the bodhran is used in various contemporary music genres, sometimes replacing traditional percussion instruments. It has also found its place in international collaborations and film soundtracks. The use of electronic bodhran in modern music has even further expanded its versatility.
+
+In summary, the bodhran has deep cultural roots and continues to evolve with the changing music landscape. Its techniques and versatility make it a fascinating instrument in both traditional and modern music scenes.",198,347,545,15493.65,stop,1473,0,1.0,0.0,0.2171,False,,True
